@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f2a1d"/>
+      <stop offset="1" stop-color="#14532d"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" rx="24" fill="url(#bg)"/>
+  <circle cx="1040" cy="60" r="150" fill="#22c55e" opacity="0.14"/>
+  <circle cx="1120" cy="280" r="110" fill="#f38020" opacity="0.16"/>
+  <text x="80" y="130" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="72" font-weight="700" fill="#ffffff">盈路 EarningRouter</text>
+  <text x="82" y="195" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="34" fill="#bbf7d0">找到你的下一条收入路径</text>
+  <text x="82" y="255" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="28" fill="#fde68a">earningrouter.pages.dev</text>
+</svg>
